@@ -61,7 +61,7 @@ Please select the difficulty level:
 3. Hard (3 chances)
 
 Type 'help' for available commands.
-
+```
 > 1
 You chose Easy
 Attempts left: 10
@@ -79,13 +79,13 @@ Enter your guess >>> 63
 🌟 New record for Easy!
 Play again? (y/n): n
 Returning to main menu...
-
+```
 ### Exiting the Game
 
 You can type `exit` or `quit` anytime, or use `Ctrl+C`/`Ctrl+D`, to safely exit. Scores are saved automatically.
 
 ## Project Structure
-
+```
 number-guessing-cli/        # Root repo folder
 │
 ├─ number_guessing/         # Main Python package
@@ -100,6 +100,8 @@ number-guessing-cli/        # Root repo folder
 ├─ LICENSE                  # MIT License
 ├─ README.md                # Project documentation       
 └─ requirements.txt         # Python dependencies 
+```
+
 ## Build Executable
 
 To create a standalone executable for Windows/macOS/Linux:
