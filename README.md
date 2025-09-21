@@ -86,7 +86,7 @@ You can type `exit` or `quit` anytime, or use `Ctrl+C`/`Ctrl+D`, to safely exit.
 
 ## Project Structure
 ```
-number-guessing-cli/        # Root repo folder
+number-guessing-game/        # Root repo folder
 │
 ├─ number_guessing/         # Main Python package
 │   ├─ __init__.py
